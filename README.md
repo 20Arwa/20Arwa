@@ -44,4 +44,4 @@ An interactive AI-powered platform designed to help Arabic-speaking children dev
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/arwa-hussain-51b540306/) | [Portfolio](https://portfolio-gamma-seven-92.vercel.app/)
+[LinkedIn](https://www.linkedin.com/in/arwa-mohammad-fullstack) | [Portfolio](https://portfolio-gamma-seven-92.vercel.app/)
