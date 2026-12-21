@@ -1,9 +1,8 @@
 # Hi, I'm Arwa
 
-**Computer Science Graduate | Full-Stack Developer**
+**Junior Full-Stack Web Developer**
 
-I enjoy building practical, user-focused web applications using React, Next.js, Node.js, and Express.js, with an interest in AI-powered applications and LLM integrations.
-
+I enjoy building practical, user-focused web applications using React, Next.js, Node.js, and Express.js, with experience in REST APIs, databases, authentication, and AI-powered integrations.
 
 ## Tech Stack
 
@@ -17,20 +16,21 @@ I enjoy building practical, user-focused web applications using React, Next.js, 
 </p>
 
 
-**Also familiar with:** REST APIs, Authentication, Zod, Clerk, Neon, Postman, LLM Integrations.
-
+**Also familiar with:** REST APIs, Authentication, Clerk, JWT, Zod, Neon, Stripe, Brevo, Google Gemini API, Webhooks, Vercel, Render, Postman.
 
 ## Featured Projects
 
 ### Medrella — Doctor Appointment Booking Platform
 
 <a href="https://github.com/20Arwa/doctor-appointment-booking">
-  <img src="./assets/medrella-preview.jpg" width="520" alt="Medrella Preview" />
+  <img src="./assets/medrella-preview.png" width="520" alt="Medrella Preview" />
 </a>
 
-A full-stack appointment booking demo featuring scheduling, patient and doctor workflows, queue management, payment history, and AI-powered assistant features.
+A full-stack appointment-booking demo featuring patient, doctor, and receptionist workflows, role-based authorization, and transactional scheduling.
 
-**Stack:** `Next.js` · `TypeScript` · `Express.js` · `PostgreSQL`
+Integrated Stripe Checkout (test mode), signed webhooks, temporary appointment-slot reservations, refund calculations, Gemini-powered assistants, and Brevo email notifications.
+
+**Stack:** `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Node.js` · `Express.js` · `PostgreSQL` · `Clerk` · `Stripe` · `Brevo` · `Google Gemini API`
 
 [Repository](https://github.com/20Arwa/doctor-appointment-booking) | [Live Demo](https://doctor-appointment-booking-steel-kappa.vercel.app/)
 
@@ -42,9 +42,11 @@ A full-stack appointment booking demo featuring scheduling, patient and doctor w
   <img src="./assets/ai-learning-assistant-preview.png" width="520" alt="AI Learning Assistant Preview" />
 </a>
 
-An AI-powered learning application that allows users to upload documents, chat with their content, generate summaries, create flashcards and quizzes, and explore concepts.
+A full-stack document-based learning application featuring AI-powered chat, summaries, flashcards, quizzes, and concept explanations.
 
-**Stack:** `Next.js` · `TypeScript` · `AI / LLM Integration`
+Implemented context-aware document retrieval using text embeddings, document chunking, and vector search.
+
+**Stack:** `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Node.js` · `Express.js` · `MongoDB` · `JWT` · `Google Gemini API`
 
 [Repository](https://github.com/20Arwa/ai-learning-assistant)
 
@@ -56,9 +58,9 @@ An AI-powered learning application that allows users to upload documents, chat w
   <img src="./assets/mulhem-preview.png" width="520" alt="Mulhem Preview" />
 </a>
 
-An interactive AI-powered platform designed to help Arabic-speaking children develop their storytelling skills through story generation, grammar correction, text-to-speech, and image generation.
+An AI-powered Arabic story-writing platform for children featuring spelling and grammar correction, text-to-image generation, and text-to-speech narration using ALLaM by SDAIA.
 
-**Stack:** `React` · `AI / LLM Integration` · `Text-to-Speech`
+**Stack:** `HTML` · `CSS` · `JavaScript` · `Python` · `Flask` · `ALLaM` · `Text-to-Speech` · `Text-to-Image`
 
 [Repository](https://github.com/20Arwa/Mulhem-GP-)
 
