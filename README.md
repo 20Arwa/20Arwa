@@ -9,9 +9,15 @@ I enjoy building practical, user-focused web applications using React, Next.js, 
 
 ## Tech Stack
 
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,git,github" alt="Tech Stack" />
+  <img
+    src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,git,github&perline=13"
+    width="520"
+    alt="Tech Stack"
+  />
 </p>
+
 
 **Also familiar with:** REST APIs, Authentication, Zod, Clerk, Neon, Postman, LLM Integrations.
 
