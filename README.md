@@ -48,13 +48,13 @@ Implemented context-aware document retrieval using text embeddings, document chu
 
 **Stack:** `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Node.js` · `Express.js` · `MongoDB` · `JWT` · `Google Gemini API`
 
-[Repository](https://github.com/20Arwa/ai-learning-assistant)
+[Repository](https://github.com/20Arwa/ai-learning-assistant) | [Video Demo](https://drive.google.com/file/d/1gxamHeCAWAM4FD8LnN1RKCgmYXWWesZ7/view?usp=drivesdk)
 
 ---
 
 ### Mulhem — AI-Powered Arabic Storytelling
 
-<a href="https://github.com/20Arwa/Mulhem-GP-">
+<a href="https://github.com/20Arwa/Mulhem-GP">
   <img src="./assets/mulhem-preview.png" width="520" alt="Mulhem Preview" />
 </a>
 
@@ -62,7 +62,7 @@ An AI-powered Arabic story-writing platform for children featuring spelling and 
 
 **Stack:** `HTML` · `CSS` · `JavaScript` · `Python` · `Flask` · `ALLaM` · `Text-to-Speech` · `Text-to-Image`
 
-[Repository](https://github.com/20Arwa/Mulhem-GP-)
+[Repository](https://github.com/20Arwa/Mulhem-GP) | [Video Demo](https://drive.google.com/file/d/17MAthKLPYm-60mmUoMCGd_SEwJ-xXmuX/view?usp=drivesdk)
 
 ---
 
