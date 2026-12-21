@@ -27,7 +27,7 @@ I enjoy building practical, user-focused web applications using React, Next.js, 
 ### Medrella — Doctor Appointment Booking Platform
 
 <a href="https://github.com/20Arwa/doctor-appointment-booking">
-  <img src="./assets/medrella-preview.png" width="520" alt="Medrella Preview" />
+  <img src="./assets/medrella-preview.jpg" width="520" alt="Medrella Preview" />
 </a>
 
 A full-stack appointment booking demo featuring scheduling, patient and doctor workflows, queue management, payment history, and AI-powered assistant features.
