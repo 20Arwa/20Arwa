@@ -68,4 +68,4 @@ An AI-powered Arabic story-writing platform for children featuring spelling and 
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/arwa-mohammad-fullstack) | [Portfolio](https://portfolio-gamma-seven-92.vercel.app/)
+[arwa1234hussain@gmail.com](arwa1234hussain@gmail.com) | [LinkedIn](https://www.linkedin.com/in/arwa-mohammad-fullstack) | [Portfolio](https://portfolio-gamma-seven-92.vercel.app/)  
